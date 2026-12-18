@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B198 – Start here</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#dce7f0;background:#0a121b;font:16px/1.6 system-ui,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 24px}header{border-bottom:1px solid #294052;margin-bottom:26px;padding-bottom:18px}
+h1{font-size:clamp(28px,5vw,39px);line-height:1.13;margin:6px 0 12px}h2{font-size:21px;margin:0 0 10px}
+p{margin:0 0 15px}small{color:#98b0c1}section{border:1px solid #294052;border-radius:12px;padding:20px;margin-top:16px;background:#101f2c}
+ol{padding-left:22px;margin:0}li{margin:8px 0}a{color:#60e5c4}code{color:#a7e9dd;overflow-wrap:anywhere}footer{margin-top:24px;color:#98b0c1;font-size:13px}
+</style>
+</head>
+<body><main>
+<header><small>B198 / industrial sensor processing</small><h1>Start the local monitor</h1>
+<p>Actual hydraulic measurements, two storage paths and one simple question: did the reading really make it to the database?</p></header>
+<section><h2>Windows: four steps</h2>
+<ol>
+<li>Install standard 64-bit CPython 3.14 for Windows x86-64.</li>
+<li>Extract the outer ZIP to a writable folder. Keep <code>condition+monitoring+of+hydraulic+systems.zip</code> right here and compressed.</li>
+<li>Run <b>Setup-Windows.cmd</b> once. It installs the supplied wheels offline and checks the existing evidence.</li>
+<li>Run <b>Start-B198.cmd</b> and open <a href="http://127.0.0.1:8000/">127.0.0.1:8000</a>. Keep the console open. Ctrl+C stops the server.</li>
+</ol>
+<p><small>The ZIP inside the ZIP is deliberate. Do not make a second database of extracted sensor files.</small></p></section>
+<section><h2>First verification</h2><p>Select cycle 1, duration 2 s, 1× speed, the five default tags and batch size 64. Run each write path separately. When finished, use <b>Run inspection → Check against source</b>.</p><p>Expected: 424 readings in each run, no missing or pending rows. A finished progress indicator is not the same thing as a matched inspection.</p></section>
+<section><h2>Reproduce the research</h2><p>The recorded benchmarks use a separate Python 3.12 environment. Read <a href="INSTALLATION.md">INSTALLATION.md</a> for Windows, Linux and macOS instructions.</p><p><a href="README.md">Project README</a> · <a href="docs/requirements.md">Requirements</a> · <a href="docs/method.md">Experiment method</a> · <a href="docs/results.md">Measured results</a></p></section>
+<footer>UCI 447 · Helwig, Pignanelli and Schütze (2015) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Local experimental application</footer>
+</main></body></html>

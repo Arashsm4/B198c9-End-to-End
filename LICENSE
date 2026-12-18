@@ -1,0 +1,13 @@
+B198 Industrial Sensor Processing System
+Copyright (c) 2026 Arash Sorati. All rights reserved.
+
+This project is supplied for academic review. No public software licence
+has been selected. Third-party software retains its respective licences.
+
+Condition monitoring of hydraulic systems, by Nikolai Helwig, Eliseo
+Pignanelli and Andreas Schütze (2015), is licensed under CC BY 4.0.
+https://doi.org/10.24432/C5CW21
+https://creativecommons.org/licenses/by/4.0/
+The derived summaries, calculated time offsets and processed measurements
+are identified in data/README.md. This complete edition includes the unchanged UCI source ZIP.
+The offline Python packages retain the licences inside each wheel.

@@ -1,0 +1,7 @@
+# Research environment: keep these settings when comparing timed runs.
+fastapi==0.136.3
+uvicorn==0.49.0
+pydantic==2.14.3
+starlette==1.2.1
+# Pytest is for checking the thing, not for running the thing.
+pytest>=7.2.2,<10
