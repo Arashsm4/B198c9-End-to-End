@@ -1,5 +1,7 @@
 # B198 – Industrial sensor data processing
 
+data-set link to download:    https://www.transfernow.net/dl/20261218xFa7xuC0
+
 **Design and Performance Evaluation of a Fault-Tolerant Real-Time Industrial Sensor Data Processing System**
 
 The main question behind the project is simple. If the software says that a pressure reading has been accepted, can that reading actually be found after an interruption? A nice-looking dashboard is useful, but it does not help much if the important measurement has disappeared somewhere between the sensor and the database.
