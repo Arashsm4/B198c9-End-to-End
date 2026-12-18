@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydraulic rig · B198</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><div><small>B198 &nbsp; / &nbsp; HYDRAULIC TEST RIG</small><h1>Telemetry monitor</h1></div>
+<span id="health" role="status">Connecting</span></header>
+<!-- Replay configuration: the switchboard, not the actual machine. --><section class="bar">
+<label>Write path<select id="mode"><option value="async">Buffered</option><option value="sync">Direct</option></select></label>
+<label>Source cycle<input id="cycle" type="number" min="1" max="2205" value="1"></label>
+<label>Duration (s)<input id="duration" type="number" min="0.1" max="60" step="0.1" value="60"></label>
+<label>Replay speed<select id="speed"><option>1</option><option>5</option><option>10</option><option>25</option></select></label>
+<label>Batch size<input id="batch" type="number" min="1" max="1024" value="64"></label>
+<button id="start" class="primary">Start replay</button><button id="stop">Stop</button></section>
+<details><summary>Channel selection · next replay</summary><div id="channels"></div></details>
+<p id="message" aria-live="polite"></p>
+<div id="metrics"></div>
+<!-- Traces from final readings. Pending records wait their turn. --><div class="layout"><section><div class="heading"><h2>Sensor traces</h2><small>CYCLE TIME · VISIBLE RANGE</small></div>
+<div id="traces"></div></section>
+<section><h2>Processing</h2><div id="counts"></div>
+<h2>Local fault tests</h2><div id="faults"></div><p>Write outages and worker pauses last three seconds. Stop ends production and keeps the worker draining.</p></section></div>
+<!-- Inspection register: the paperwork gets its own desk. --><section class="review">
+<div class="heading"><h2>Run inspection</h2><small>FINAL ROWS · SOURCE CHECK</small></div>
+<div class="tools"><select id="register" aria-label="Select a recorded run"></select>
+<button id="verify" class="primary">Check against source</button>
+<a id="export" hidden>Readings CSV</a><a id="inspection" hidden>Inspection JSON</a></div>
+<p id="verdict" aria-live="polite">Complete a replay to compare its final values with the original ZIP.</p>
+<div id="checkRows"></div>
+</section>
+<!-- Stored campaign comparisons, not a live benchmark. --><section><div class="heading"><h2>Benchmark comparison</h2><small>MEDIANS</small></div>
+<div class="tools"><label for="campaign">Test series</label><select id="campaign"><option value="">Original · 60 trials</option><option value="verification">Repeat · 60 trials</option><option value="sustained">Full cycles · 10 trials</option></select></div><p id="notes"></p>
+<img id="chart" alt="Original benchmark medians" style="width:100%" hidden><div id="comparison"></div></section>
+<footer>UCI 447 · Helwig, Pignanelli &amp; Schütze (2015) · CC BY 4.0 · Simulated acquisition</footer>
+</main><script src="/app.js"></script></body></html>

@@ -1,0 +1,10 @@
+{
+  "processor": "AMD Ryzen 5 5600 6-Core Processor",
+  "logical_processors": 12,
+  "usable_ram_gib": 15.927780151367188,
+  "storage": "Local Windows D: volume, physical media type unverified",
+  "pytest": "7.2.2",
+  "clock": "time.perf_counter",
+  "dataset": "original UCI 447 ZIP in workspace",
+  "conditions": "Shared workstation. UI smoke test overlapped part of the run. No CPU affinity or cache reset."
+}

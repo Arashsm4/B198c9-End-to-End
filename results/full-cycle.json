@@ -1,0 +1,118 @@
+[
+  {
+    "status": {
+      "mode": "async",
+      "attempts": 12720,
+      "accepted": 12720,
+      "stored": 12720,
+      "rejected": 0,
+      "retries": 0,
+      "duplicates": 0,
+      "pending": 0,
+      "peak": 239,
+      "worker": true,
+      "batch": 64,
+      "fault": "",
+      "eps": 0.0,
+      "ack_ms": {
+        "mean": 1826.3931071068605,
+        "median": 4.019349999964561,
+        "p95": 7977.52289999994,
+        "p99": 9063.004699999852
+      },
+      "commit_ms": {
+        "mean": 1863.08916653296,
+        "median": 16.90999999993892,
+        "p95": 8019.630499999948,
+        "p99": 9118.534499999896
+      },
+      "active": false,
+      "failure": "",
+      "reopened": false,
+      "expected": 12720,
+      "received": 12720,
+      "missing": 0,
+      "remaining": 0,
+      "config": {
+        "mode": "async",
+        "cycle": 1,
+        "seconds": 60,
+        "speed": 1.0,
+        "batch": 64,
+        "sensors": [
+          "PS1",
+          "EPS1",
+          "FS1",
+          "TS1",
+          "VS1"
+        ]
+      }
+    },
+    "source_check": {
+      "correct": 12720,
+      "missing": 0,
+      "mismatch": 0,
+      "unexpected": 0,
+      "stored_duplicates": 0,
+      "complete": 100.0
+    }
+  },
+  {
+    "status": {
+      "mode": "sync",
+      "attempts": 12720,
+      "accepted": 12720,
+      "stored": 12720,
+      "rejected": 0,
+      "retries": 0,
+      "duplicates": 0,
+      "pending": 0,
+      "peak": 0,
+      "worker": false,
+      "batch": 64,
+      "fault": "",
+      "eps": 0.0,
+      "ack_ms": {
+        "mean": 396.1087730582066,
+        "median": 66.23994999995375,
+        "p95": 1464.5202000001518,
+        "p99": 1991.0102999999708
+      },
+      "commit_ms": {
+        "mean": 396.1087730582066,
+        "median": 66.23994999995375,
+        "p95": 1464.5202000001518,
+        "p99": 1991.0102999999708
+      },
+      "active": false,
+      "failure": "",
+      "reopened": false,
+      "expected": 12720,
+      "received": 12720,
+      "missing": 0,
+      "remaining": 0,
+      "config": {
+        "mode": "sync",
+        "cycle": 1,
+        "seconds": 60,
+        "speed": 1.0,
+        "batch": 64,
+        "sensors": [
+          "PS1",
+          "EPS1",
+          "FS1",
+          "TS1",
+          "VS1"
+        ]
+      }
+    },
+    "source_check": {
+      "correct": 12720,
+      "missing": 0,
+      "mismatch": 0,
+      "unexpected": 0,
+      "stored_duplicates": 0,
+      "complete": 100.0
+    }
+  }
+]

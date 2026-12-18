@@ -1,0 +1,546 @@
+{
+  "archive": "condition+monitoring+of+hydraulic+systems.zip",
+  "bytes": 76601704,
+  "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "same_as_baseline": true,
+  "valid": true,
+  "files": [
+    {
+      "name": "CE.txt",
+      "bytes": 911516,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "2adc6e258be8e3b7a303b7962f485a7984099cea21248c3bf9f18c7d87283c09",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Virtual cooling efficiency",
+      "unit": "%",
+      "hz": 1,
+      "observations": 132300,
+      "min": 17.042,
+      "max": 48.777,
+      "mean": 31.299077127740027,
+      "sd": 11.577905927242726
+    },
+    {
+      "name": "CP.txt",
+      "bytes": 779343,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "63f60132cb5a30879c6f5c73640a39c69e416013195fe62dafe5133b0747baf4",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Virtual cooling power",
+      "unit": "kW",
+      "hz": 1,
+      "observations": 132300,
+      "min": 1.016,
+      "max": 2.909,
+      "mean": 1.8083985034013605,
+      "sd": 0.2793263951766034
+    },
+    {
+      "name": "description.txt",
+      "bytes": 4044,
+      "sha256": "a115e362976a4532bc7d28c471caa257514584bb3f4f6f06f760ca1236761a63"
+    },
+    {
+      "name": "EPS1.txt",
+      "bytes": 87411594,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Motor power",
+      "unit": "W",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 2097.8,
+      "max": 2995.2,
+      "mean": 2495.509202554793,
+      "sd": 218.22222935419273
+    },
+    {
+      "name": "FS1.txt",
+      "bytes": 7581926,
+      "rows": 2205,
+      "widths": {
+        "600": 2205
+      },
+      "expected_width": 600,
+      "sha256": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Volume flow",
+      "unit": "L/min",
+      "hz": 10,
+      "observations": 1323000,
+      "min": 0.0,
+      "max": 20.479,
+      "mean": 6.198549362055926,
+      "sd": 3.2138256150251294
+    },
+    {
+      "name": "FS2.txt",
+      "bytes": 8271923,
+      "rows": 2205,
+      "widths": {
+        "600": 2205
+      },
+      "expected_width": 600,
+      "sha256": "5ee983f88e15ee054846b183224ebcab568b07e3bbe70a4f7f838e603cf1177f",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Volume flow",
+      "unit": "L/min",
+      "hz": 10,
+      "observations": 1323000,
+      "min": 8.764,
+      "max": 10.453,
+      "mean": 9.64945304081634,
+      "sd": 0.44948889940997755
+    },
+    {
+      "name": "profile.txt",
+      "bytes": 31196,
+      "rows": 2205,
+      "widths": {
+        "5": 2205
+      },
+      "expected_width": 5,
+      "sha256": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "label_counts": [
+        {
+          "3": 732,
+          "20": 732,
+          "100": 741
+        },
+        {
+          "100": 1125,
+          "73": 360,
+          "80": 360,
+          "90": 360
+        },
+        {
+          "0": 1221,
+          "2": 492,
+          "1": 492
+        },
+        {
+          "130": 599,
+          "115": 399,
+          "100": 399,
+          "90": 808
+        },
+        {
+          "1": 756,
+          "0": 1449
+        }
+      ]
+    },
+    {
+      "name": "PS1.txt",
+      "bytes": 91391892,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Pressure",
+      "unit": "bar",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 133.13,
+      "max": 191.92,
+      "mean": 160.48531465910784,
+      "sd": 16.13333028852899
+    },
+    {
+      "name": "PS2.txt",
+      "bytes": 82373611,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "2c283dac9a874828ac98badd172a136d52b1de580afb05311c47dc02e5e420c5",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Pressure",
+      "unit": "bar",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 0.0,
+      "max": 167.77,
+      "mean": 109.37990624444447,
+      "sd": 48.103171550295485
+    },
+    {
+      "name": "PS3.txt",
+      "bytes": 69916801,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "e671e83d99f37bcfe001fed22cb429002a9da8cad026f8abe4c1b7b284c8637f",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Pressure",
+      "unit": "bar",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 0.0,
+      "max": 18.828,
+      "mean": 1.7532274975812543,
+      "sd": 0.9347073824134482
+    },
+    {
+      "name": "PS4.txt",
+      "bytes": 46698180,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "fb58417e4a2c4f11d5614b31813b6942eb97f50690688d045090e3e4db2b252f",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Pressure",
+      "unit": "bar",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 0.0,
+      "max": 10.266,
+      "mean": 2.600265957898711,
+      "sd": 4.297607137710474
+    },
+    {
+      "name": "PS5.txt",
+      "bytes": 77776429,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "42b08cddc1fda06ae0b1c665e208680deb7ad1fff9b9cd9b9879a5820fdf4eca",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Pressure",
+      "unit": "bar",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 8.318,
+      "max": 10.041,
+      "mean": 9.163320086545731,
+      "sd": 0.5765989268981367
+    },
+    {
+      "name": "PS6.txt",
+      "bytes": 77875407,
+      "rows": 2205,
+      "widths": {
+        "6000": 2205
+      },
+      "expected_width": 6000,
+      "sha256": "9588d363210ab250cf179d930b6b8831643b55bfd8460e54374df18f37456573",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Pressure",
+      "unit": "bar",
+      "hz": 100,
+      "observations": 13230000,
+      "min": 8.268,
+      "max": 9.91,
+      "mean": 9.079362750718062,
+      "sd": 0.5499271069322699
+    },
+    {
+      "name": "SE.txt",
+      "bytes": 824838,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "4c04994cb28b82c001b4931acecf8099e9fe5c864f361c0a7435fbf8745361a1",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Efficiency factor",
+      "unit": "%",
+      "hz": 1,
+      "observations": 132300,
+      "min": 0.0,
+      "max": 100.6,
+      "mean": 55.287899606953864,
+      "sd": 25.642184111366443
+    },
+    {
+      "name": "TS1.txt",
+      "bytes": 904586,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "49cae5e9013d8e230698d95f53a98bb77fedfe3c86985b812cf701dcc9ef06d8",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Temperature",
+      "unit": "°C",
+      "hz": 1,
+      "observations": 132300,
+      "min": 34.984,
+      "max": 58.207,
+      "mean": 45.42456672713526,
+      "sd": 7.992534507704026
+    },
+    {
+      "name": "TS2.txt",
+      "bytes": 910594,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "34115a5b86886d83c0592c1ed259605634a8c83d3a051e97bf3e5790f1db58fa",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Temperature",
+      "unit": "°C",
+      "hz": 1,
+      "observations": 132300,
+      "min": 40.707,
+      "max": 62.176,
+      "mean": 50.36597854119422,
+      "sd": 7.395596047966812
+    },
+    {
+      "name": "TS3.txt",
+      "bytes": 908805,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "cc271852b4caad39a3b8f5c36d948b57f6cab761dad8b4c7bdd7cb7e99c0b980",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Temperature",
+      "unit": "°C",
+      "hz": 1,
+      "observations": 132300,
+      "min": 38.145,
+      "max": 59.539,
+      "mean": 47.66212148148145,
+      "sd": 7.4505757333942855
+    },
+    {
+      "name": "TS4.txt",
+      "bytes": 910127,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "548b903f7cd4ea7f2497c0063bdda4bdf8793d55ff43a7d694b8cb835eaf2f55",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Temperature",
+      "unit": "°C",
+      "hz": 1,
+      "observations": 132300,
+      "min": 30.355,
+      "max": 53.145,
+      "mean": 40.73565407407403,
+      "sd": 8.106324116426707
+    },
+    {
+      "name": "VS1.txt",
+      "bytes": 778499,
+      "rows": 2205,
+      "widths": {
+        "60": 2205
+      },
+      "expected_width": 60,
+      "sha256": "a6227d9bcb807ee9835c32e73834d3eb9262f0f5cad1b176ca10c473ced25e99",
+      "errors": {
+        "missing": 0,
+        "non_numeric": 0,
+        "non_finite": 0,
+        "bad_labels": 0,
+        "extra_fields": 0,
+        "wrong_width": 0
+      },
+      "examples": [],
+      "valid": true,
+      "quantity": "Vibration",
+      "unit": "mm/s",
+      "hz": 1,
+      "observations": 132300,
+      "min": 0.483,
+      "max": 2.546,
+      "mean": 0.6133153439153427,
+      "sd": 0.08046054754756651
+    },
+    {
+      "name": "documentation.txt",
+      "bytes": 4719,
+      "sha256": "9fe5ce23d5b850df9bf38335588aa98601475b42b7551d10e84b1d075f7b62b4"
+    }
+  ],
+  "observations": 96314400,
+  "missing_files": [],
+  "extra_files": []
+}
